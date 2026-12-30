@@ -1,0 +1,9 @@
+project: savantenvs/at_device
+target: fuzz_resp_a9g
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_resp_a9g/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_resp_a9g
+    libfuzzer: true
+    timeout: 10
